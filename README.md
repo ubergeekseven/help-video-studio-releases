@@ -24,7 +24,7 @@ Settings → Updates picks the channel:
 
 The release named **channels** holds the small files the program reads to find its newest version; there's nothing to download there.
 
-A portable copy doesn't update itself: download the new zip and unzip it over the old folder.
+A portable copy doesn't update itself. Download the new zip and copy its files over the old folder, all but `settings.toml`, which holds that copy's settings.
 
 ## Included software
 
